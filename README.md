@@ -2,59 +2,58 @@
 
 ## 📘 Overview
 The **Text Summarizer App** is an AI-powered web application that automatically generates concise and meaningful summaries from large chunks of text.  
-It leverages Natural Language Processing (NLP) models to extract the most important information, saving users time while preserving key context.
+It leverages advanced Natural Language Processing (NLP) models to extract or rephrase key information, helping users save time while retaining essential context.
 
 ---
 
 ## 🚀 Features
-- 🧠 **Automatic Summarization** – Generates short summaries from long text passages.  
-- ✍️ **Multiple Input Options** – Paste text directly or upload a `.txt` or `.pdf` file.  
-- ⚡ **Abstractive & Extractive Summarization** modes.  
-- 🌐 **User-Friendly Interface** built with Streamlit.  
-- 📱 **Responsive Web App** that runs entirely in the browser.  
+- 🧠 **Automatic Summarization** – Generate short and coherent summaries from long text.  
+- 📄 **Supports Text & File Uploads** – Paste text directly or upload `.txt` / `.pdf` documents.  
+- ⚙️ **Abstractive & Extractive Modes** – Choose between AI rephrasing or key-sentence extraction.  
+- 💻 **Interactive Web App** – Simple, responsive interface powered by Streamlit.  
+- ⚡ **Fast and Efficient** – Uses transformer-based models for high-quality results.
 
 ---
 
 ## 🧰 Tech Stack
 | Component | Technology |
 |------------|-------------|
-| Frontend/UI | Streamlit |
-| NLP Model | Hugging Face Transformers (BART / T5) |
-| Language | Python |
-| Environment | Virtualenv or Conda |
-| Libraries | `transformers`, `torch`, `nltk`, `streamlit`, `PyPDF2` |
+| **Frontend/UI** | Streamlit |
+| **Model** | Hugging Face Transformers (BART / T5) |
+| **Language** | Python |
+| **Libraries** | `transformers`, `torch`, `streamlit`, `nltk`, `PyPDF2` |
 
 ---
 
 ## 🧑‍💻 Installation
 
-### 1️⃣ Clone the repository
+### 1️⃣ Clone the Repository
 ```bash
 git clone https://github.com/<your-username>/text_summarizer.git
 cd text_summarizer
-2️⃣ Create a virtual environment
+2️⃣ Create a Virtual Environment
 bash
 Copy code
 python -m venv venv
 source venv/bin/activate   # (Linux/Mac)
 venv\Scripts\activate      # (Windows)
-3️⃣ Install dependencies
+3️⃣ Install Dependencies
 bash
 Copy code
 pip install -r requirements.txt
 ▶️ Usage
-Run the Streamlit app
+Run the Streamlit App
 bash
 Copy code
 streamlit run app.py
-How to use:
-Paste or upload a document in the text box.
+How to Use:
+Enter or upload your text in the provided input area.
 
-Select summarization mode (Extractive / Abstractive).
+Select summarization mode (Extractive or Abstractive).
 
-Click “Summarize” to generate the output instantly.
+Click Summarize to generate a concise summary.
 
-Copy or download the summarized text.
+Copy, download, or compare the summarized text.
 
 📦 Example Output
 Input Text:
@@ -63,23 +62,28 @@ Artificial intelligence (AI) refers to the simulation of human intelligence in m
 
 Generated Summary:
 
-AI enables machines to perform human-like tasks through data learning and decision-making algorithms.
+AI enables machines to perform human-like tasks through learning and decision-making algorithms.
 
-🧠 Future Improvements
-Support for multilingual summarization.
+🧠 Future Enhancements
+🌍 Multilingual summarization support.
 
-Integration with speech-to-text summarization.
+🎙 Integration with speech-to-text for summarizing audio content.
 
-Advanced model fine-tuning for domain-specific texts.
+📊 Improved fine-tuning for domain-specific data.
 
-REST API endpoint for external integration.
+🧩 REST API for third-party integration.
 
 🤝 Contributing
 Contributions are welcome!
-Please fork the repository and submit a pull request with your improvements.
+
+Fork the repository.
+
+Create a new branch for your feature.
+
+Submit a pull request with clear details.
 
 📄 License
-This project is licensed under the MIT License – feel free to use and modify it.
+This project is licensed under the MIT License – you’re free to use and modify it.
 
 🌟 Acknowledgments
 Hugging Face Transformers
@@ -88,5 +92,5 @@ Streamlit
 
 PyTorch
 
-💡 Author
+👨‍💻 Author
 Syed Ahamed Ali
